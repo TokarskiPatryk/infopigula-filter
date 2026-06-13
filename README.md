@@ -4,6 +4,20 @@ Skrypt pobiera codzienny newsletter [InfoPiguła](https://www.infopigula.pl/) ze
 
 Działa automatycznie od poniedziałku do soboty. W niedzielę nic nie robi (newsletter i tak nie przychodzi). Jeśli w dzień roboczy newsletter nie dotrze, skrypt wysyła powiadomienie o braku.
 
+## Spis treści
+
+- [Co robi filtr](#co-robi-filtr)
+- [Wymagania](#wymagania)
+  - [Hasło do aplikacji o2.pl](#hasło-do-aplikacji-o2pl)
+- [Instalacja](#instalacja)
+- [Konfiguracja](#konfiguracja)
+- [Uruchomienie ręczne](#uruchomienie-ręczne)
+- [Crontab — automatyczne uruchamianie](#crontab--automatyczne-uruchamianie)
+  - [Weryfikacja](#weryfikacja)
+- [Inni dostawcy poczty (np. Gmail)](#inni-dostawcy-poczty-np-gmail)
+  - [Konfiguracja dla Gmaila](#konfiguracja-dla-gmaila)
+- [Zmiana filtra](#zmiana-filtra)
+
 ## Co robi filtr
 
 Claude usuwa:
