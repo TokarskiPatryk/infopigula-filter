@@ -4,6 +4,8 @@ Skrypt pobiera codzienny newsletter [InfoPiguła](https://www.infopigula.pl/) ze
 
 Działa automatycznie od poniedziałku do soboty. W niedzielę nic nie robi (newsletter i tak nie przychodzi). Jeśli w dzień roboczy newsletter nie dotrze, skrypt wysyła powiadomienie o braku.
 
+<img width="1668" height="974" alt="image" src="https://github.com/user-attachments/assets/068738bf-6945-422b-b8b1-baf5eb7d778e" />
+
 ## Spis treści
 
 - [Co robi filtr](#co-robi-filtr)
